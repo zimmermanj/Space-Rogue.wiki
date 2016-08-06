@@ -50,7 +50,10 @@ Features to implement:
 * Map screen
 * Multiple playable characters
 * Occasional space battles during groundplay
-
+* chemicals colored in inventory by effect
+* stacking items
+* harvesting
+*
 
 
 
